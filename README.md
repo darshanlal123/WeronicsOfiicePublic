@@ -9,6 +9,8 @@
 [![Windows x64](https://img.shields.io/badge/Windows-10%20%2F%2011%20%2F%20Server%20(x64)-0078D6?style=for-the-badge&logo=windows)](https://github.com/darshanlal123/WeronicsOfiicePublic/releases/latest)
 [![Latest Release](https://img.shields.io/badge/Latest%20Release-Download%20Now-16a34a?style=for-the-badge&logo=github)](https://github.com/darshanlal123/WeronicsOfiicePublic/releases/latest)
 
+[Download Latest Builds](https://github.com/darshanlal123/WeronicsOfiicePublic/releases/latest) · [Step-by-Step User Guide](docs/USER_GUIDE.md)
+
 </div>
 
 > This repository hosts **official compiled Windows releases and auto-updates** for **Weronics Office Suite**.
