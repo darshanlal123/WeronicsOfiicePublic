@@ -19,12 +19,12 @@
 
 ## Download Weronics Office Suite
 
-Go to [**Releases (Always Latest)**](https://github.com/darshanlal123/WeronicsOfiicePublic/releases/latest) or download `v1.0.0` directly below:
+Go to [**Releases (Always Latest)**](https://github.com/darshanlal123/WeronicsOfiicePublic/releases/latest) or download `v1.0.1` directly below:
 
 | Version Type | File Name | How It Works | Download Link |
 | :--- | :--- | :--- | :--- |
-| **Desktop Installer (Recommended)** | `Weronics-Office-Suite-Setup-1.0.0.exe` | Standard Windows installer with shortcuts + automatic silent background updates | [**Download Desktop Installer (.exe)**](https://github.com/darshanlal123/WeronicsOfiicePublic/releases/download/v1.0.0/Weronics-Office-Suite-Setup-1.0.0.exe) |
-| **Portable App (No Install)** | `Weronics-Office-Suite-Portable-1.0.0.exe` | Single `.exe` — run directly from any folder or USB drive + 1-click update downloader inside the app | [**Download Portable (.exe)**](https://github.com/darshanlal123/WeronicsOfiicePublic/releases/download/v1.0.0/Weronics-Office-Suite-Portable-1.0.0.exe) |
+| **Desktop Installer (Recommended)** | `Weronics-Office-Suite-Setup-1.0.1.exe` | Standard Windows installer with shortcuts + automatic silent background updates | [**Download Desktop Installer (.exe)**](https://github.com/darshanlal123/WeronicsOfiicePublic/releases/download/v1.0.1/Weronics-Office-Suite-Setup-1.0.1.exe) |
+| **Portable App (No Install)** | `Weronics-Office-Suite-Portable-1.0.1.exe` | Single `.exe` — run directly from any folder or USB drive + 1-click update downloader inside the app | [**Download Portable (.exe)**](https://github.com/darshanlal123/WeronicsOfiicePublic/releases/download/v1.0.1/Weronics-Office-Suite-Portable-1.0.1.exe) |
 
 > **All Versions Archive:** [View all releases & changelogs](https://github.com/darshanlal123/WeronicsOfiicePublic/releases)
 
